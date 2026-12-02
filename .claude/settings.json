@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "awk 'f>=2; /^---$/{f++}' \"$CLAUDE_PROJECT_DIR/.claude/skills/ponytail/SKILL.md\""
+          }
+        ]
+      }
+    ]
+  }
+}
